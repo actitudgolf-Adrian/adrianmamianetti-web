@@ -12,6 +12,13 @@
   .filtro{border:1px solid var(--linea); background:var(--pergamino-alto); color:var(--verde-fairway); padding:7px 14px; font-size:0.85rem; cursor:pointer; border-radius:2px; font-family:inherit;}
   .filtro:hover{border-color:var(--terracota);}
   .filtro.activo{background:var(--verde-fairway); color:var(--pergamino-alto); border-color:var(--verde-fairway);}
+  .libro-card{max-width:760px; margin:0 auto 18px; padding:0 24px;}
+  .libro-card a{display:flex; gap:16px; align-items:center; background:var(--pergamino-alto); border:1px solid var(--linea); padding:14px 16px; border-radius:2px;}
+  .libro-card a:hover{border-color:var(--terracota);}
+  .libro-card img{width:64px; height:auto; border:1px solid var(--linea); flex:none;}
+  .libro-card .lc-t{font-weight:600; color:var(--verde-fairway);}
+  .libro-card .lc-s{font-size:0.88rem; color:#5b5f50; margin-top:2px;}
+  .libro-card .lc-c{font-size:0.85rem; color:var(--terracota); margin-top:4px; display:block;}
 </style>
 </head>
 <body>
@@ -34,6 +41,16 @@
 </div>
 <div class="invitacion-wrap">
   <p class="invitacion">Te invito a mi mundo por unos minutos —con sus virtudes y defectos, como el de cada uno—. Un espacio para que, si algo te resuena, te lo lleves. Y si no, no pasa nada: la invitación estuvo abierta igual.</p>
+</div>
+<div class="libro-card">
+  <a href="libro.html">
+    <img src="tapa.jpg" alt="Tapa de Certezas estivales">
+    <div>
+      <div class="lc-t">Certezas estivales</div>
+      <div class="lc-s">Un viaje en poesías junto a Idilio Temple</div>
+      <span class="lc-c">Ver el libro →</span>
+    </div>
+  </a>
 </div>
 <div class="filtros" id="filtros">
   <button type="button" class="filtro activo" data-cat="todas" aria-pressed="true">Todas (16)</button>
